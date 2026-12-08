@@ -1,0 +1,38 @@
+
+# Visual Studio temporary files and cache
+.vs/
+ipch/
+*.ipch
+*.pch
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.opendb
+*.cache
+
+# Visual Studio user-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiled files
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+
+# Windows generated files
+Thumbs.db
+Desktop.ini
