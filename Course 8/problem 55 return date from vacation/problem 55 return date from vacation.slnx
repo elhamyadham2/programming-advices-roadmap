@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="problem 55 return date from vacation/problem 55 return date from vacation.vcxproj" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lesson 12 add number to the date and print it/lesson 12 add number to the date and print it.vcxproj" />
+</Solution>

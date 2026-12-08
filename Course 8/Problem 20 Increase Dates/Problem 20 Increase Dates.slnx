@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Problem 20 Increase Dates/Problem 20 Increase Dates.vcxproj" />
+</Solution>
